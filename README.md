@@ -350,4 +350,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): free for noncommercial use. See [LICENSE.md](./LICENSE.md). Versions up to 1.0.3 were released under ISC, see [NOTICE.md](./NOTICE.md).
+[MITNC-1.1](https://github.com/the-shop/mitnc) (MIT + No Capture). See [LICENSE.md](./LICENSE.md). Versions up to 1.0.3 were released under ISC, see [NOTICE.md](./NOTICE.md).
