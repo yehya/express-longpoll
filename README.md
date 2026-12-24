@@ -350,4 +350,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for version history.
 
 ## License
 
-ISC
+MIT. Versions up to 1.0.3 were released under ISC.
