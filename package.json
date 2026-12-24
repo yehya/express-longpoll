@@ -25,7 +25,7 @@
         "typescript"
     ],
     "author": "Yehya Awad <yehyaawad@hotmail.com> (http://www.yehyaawad.com/)",
-    "license": "MIT",
+    "license": "PolyForm-Noncommercial-1.0.0",
     "engines": {
         "node": ">=14.0.0"
     },
